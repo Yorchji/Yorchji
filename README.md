@@ -1,46 +1,64 @@
-# 👋 หวัดดีครับ! ผม Tanawin Intarattanaphol
+# 👋 Hey, I'm Yorchji!
 
-### 🌱 นักศึกษาสายเขียนโค้ด ที่กำลังมองหาโอกาสเติบโตไปกับทีมดี ๆ
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full+Stack+Developer+in+Progress;Learning+DevOps+%26+Cloud+Technology;Building+Something+Cool+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=24\&pause=1000\&color=00F7FF\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Student;Full+Stack+Developer+in+Progress;Learning+DevOps+%26+Cloud+Technology;Building+Something+Cool+%F0%9F%9A%80)" />
 
----
-
-### 🧑‍💻 มาทำความรู้จักกัน
-
-- 🎓 ตอนนี้กำลังเรียนรู้เรื่อง **การเขียนโปรแกรมและการพัฒนาซอฟต์แวร์**
-- 🔍 สนใจ **[Developer]**
-- 📚 ชอบเรียนรู้สิ่งใหม่ ๆ และลองเอามาทำเป็นโปรเจกต์
-- 🤝 กำลังมองหาโอกาส **ฝึกงาน / Junior Developer**
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Yorchji&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=Yorchji\&label=Profile%20Views\&color=blueviolet\&style=flat)" /> \</p>
 
 ---
 
-### 🛠️ ภาษาที่เขียนได้
+## 🧑‍💻 About Me
 
-`Python` · `C` · `Java`
-
----
-
-### 🚀 โปรเจกต์ที่ลองทำ
-
-#### 📌 [ชื่อโปรเจกต์]
-
-- 🧩 ผมทำ: [สิ่งที่พัฒนา]
-- 🧰 ใช้: [ภาษา / Framework / เครื่องมือ]
-- 🔗 [ลองดูโปรเจกต์](ใส่ลิงก์)
+- 🎓 Computer Science / IT Student
+- 💻 Interested in Full Stack Development
+- ⚙️ Exploring DevOps, CI/CD & Cloud Technologies
+- 🗄️ Learning Backend Development and Database Design
+- 🚀 Passionate about building projects and learning new technologies
 
 ---
 
-### 📈 ช่วงนี้กำลังฝึก
+## 🛠️ Tech Stack
 
-- 🧠 คิดแก้ปัญหาให้เป็นขั้นตอน
-- 🧹 เขียนโค้ดให้อ่านง่ายและดูแลต่อได้
-- 🌐 ทำโปรเจกต์ที่คนอื่นลองใช้ได้จริง
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,react,mysql,git,github,docker,linux,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,ts,python,nodejs,react,mysql,git,github,docker,linux,vscode\&theme=dark)" />
+\</p>
 
 ---
 
-### 📫 แวะมาทักกันได้
+## 📊 GitHub Stats
 
-- 💼 **LinkedIn:** [ชื่อโปรไฟล์ของคุณ](ใส่ลิงก์)
-- 📧 **Email:** [อีเมลสำหรับสมัครงาน](mailto:your.email@example.com)
-- 🌐 **Portfolio:** [ผลงานของผม](ใส่ลิงก์)
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Yorchji&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Yorchji\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Yorchji&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Yorchji\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-ยินดีพูดคุย แลกเปลี่ยนไอเดีย และเรียนรู้ไปด้วยกันครับ 😊
+---
+
+## 🔥 GitHub Streak
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=Yorchji&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Yorchji\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+---
+
+## 🐍 Contribution Snake
+
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Yorchji/Yorchji/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/Yorchji/Yorchji/output/github-contribution-grid-snake-dark.svg)" />
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Yorchji](https://github.com/Yorchji)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Yorchji-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Yorchji-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Code. Learn. Build. Repeat."\</i> 🚀
+\</p>
